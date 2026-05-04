@@ -12,6 +12,9 @@ export const metadata: Metadata = {
       "Create Base-styled memes in your browser and export them as PNG images.",
     type: "website",
   },
+  other: {
+    "base:app_id": "69f83c26e118a89c0eb726be",
+  },
 };
 
 export default function RootLayout({
