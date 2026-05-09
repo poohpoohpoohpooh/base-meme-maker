@@ -18,6 +18,8 @@ export const metadata: Metadata = {
   },
   other: {
     "base:app_id": "69f83c26e118a89c0eb726be",
+    "talentapp:project_verification":
+      "bf0d638ac3a410f70d1154529eb916a7fe7d502da65342f19e42ddfceae2186b1239808ac96d9b428c6cc397affd89df393a7ea88bf97d47b006444fbeec20e2",
   },
 };
 
